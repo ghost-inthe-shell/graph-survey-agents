@@ -1,0 +1,63 @@
+{
+  "common": {
+    "user_agent": "graph-survey-agents/0.1"
+  },
+  "arxiv": {
+    "timeout": 20,
+    "min_request_interval": 3.0
+  },
+  "openalex": {
+    "api_key": "",
+    "email": "your-email@example.com",
+    "timeout": 20,
+    "min_request_interval": 0.2
+  },
+  "dblp": {
+    "timeout": 20,
+    "min_request_interval": 2.0
+  },
+  "semantic_scholar": {
+    "api_key": "",
+    "base_url": "https://api.semanticscholar.org/graph/v1",
+    "auth_scheme": "x-api-key",
+    "timeout": 20,
+    "min_request_interval": 1.0
+  },
+  "unpaywall": {
+    "email": "your-email@example.com"
+  },
+  "tavily": {
+    "api_key": "",
+    "timeout": 30,
+    "min_request_interval": 1.0,
+    "preferred_domains": [
+      "arxiv.org",
+      "openreview.net",
+      "paperswithcode.com",
+      "github.com",
+      "huggingface.co",
+      "neurips.cc",
+      "icml.cc",
+      "iclr.cc",
+      "cv-foundation.org",
+      "thecvf.com",
+      "aclanthology.org",
+      "ai.meta.com",
+      "research.google",
+      "deepmind.google",
+      "openai.com",
+      "microsoft.com",
+      "research.microsoft.com",
+      "nvidia.com",
+      "developer.nvidia.com",
+      "machinelearning.apple.com"
+    ],
+    "exclude_domains": []
+  },
+  "paper_fetch": {
+    "timeout": 30,
+    "min_request_interval": 1.0,
+    "max_bytes": 30000000,
+    "output_dir": "downloads/papers"
+  }
+}
